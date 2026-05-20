@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>MEKANIK INDUSTRI </title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <style>
+
+.logo {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+
+
+
+    body {
+      background: #f5f6f8;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      background: #1e293b;
+    }
+
+    .navbar a {
+      color: white !important;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(37,99,235,0.7)),
+      url('.//memori/TEKNIK MI 1.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 90px 20px;
+      animation: fadeIn 1.5s;
+    }
+
+    .card-custom {
+      border-radius: 15px;
+      transition: 0.3s;
+      animation: fadeUp 1s;
+    }
+
+    .card-custom:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .sidebar {
+      border-radius: 15px;
+      animation: fadeUp 1.2s;
+    }
+
+    .progress-bar {
+      background: linear-gradient(90deg, #2563eb, #60a5fa);
+    }
+
+    .badge-custom {
+      background: #2563eb;
+      color: white;
+      font-size: 12px;
+      border-radius: 10px;
+      padding: 4px 10px;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes fadeUp {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    footer {
+      background: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+
+    .dropdown-menu {
+  background-color: #1e293b;
+  border: none;
+}
+
+.dropdown-menu .dropdown-item {
+  color: white;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #2563eb;
+  color: white;
+}
+
+
+
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+   <a class="navbar-brand d-flex align-items-center text-white fw-bold">
+  <img src=".//memori/logo mi.png" class="logo me-2" onerror="this.style.display='none'">
+  MEKANIK INDUSTRI
+</a>
+
+    <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+      ☰
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Visi Misi</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Data Siswa</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Jurusan
+          </a>
+ 
+          <ul class="dropdown-menu dropdown-menu-end">
+
+            <li><a class="dropdown-item d-flex align-items-center" href="teknik pemesinan.html"> 🔧<span class="ms-2">TEKNIK PEMESINAN</span></a></li>
+            <li><a class="dropdown-item d-flex align-items-center" href="teknik tenaga listrik.html">⚡<span class="ms-2">INSTALANSI TENAGA LISTRIK</span></a></li>
+            <li><a class="dropdown-item d-flex align-items-center" href="teknik kendaraan ringan.html">🚗 <span class="ms-2">TEKNIK KENDARAAN RINGAN</span></a></li>
+            <li><a class="dropdown-item d-flex align-items-center" href="otomasi industri.html">🔩<span class="ms-2">OTOMASI INDUSTRI</span></a></li>
+            <li><a class="dropdown-item d-flex align-items-center" href="desain komunikasi visual.html">💻 <span class="ms-2">DESAIN KOMUNIKASI VISUAL</span></a></li>
+            <li><a class="dropdown-item d-flex align-items-center" href="mekanik industri.html">🛠️<span class="ms-2">MEKANIK INDUSTRI</span></a></li>
+
+          </ul>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="fw-bold">TEKNIK MEKANIK INDUSTRI</h1>
+  <p>Jurusan yang membekali peserta didik supaya terampil, dan mempunyai keunggulan.</p>
+</section>
+
+<!-- CONTENT -->
+<div class="container mt-4">
+  <div class="row g-4">
+
+    <!-- KIRI -->
+    <div class="col-lg-8">
+      <div class="card p-4 card-custom">
+        <h4 class="fw-bold">Menciptakan Kinerja yang Unggul</h4>
+        <p>
+         Mekanik Industri adalah program keahlian yang mempelajari cara merancang, membuat, memasang, mengoperasikan, dan merawat peralatan atau mesin-mesin yang digunakan dalam proses produksi industri. Fokus utamanya adalah pada sistem mekanik dan permesinan.
+        </p>
+
+        <hr>
+
+        <h5>Fasilitas Unggulan</h5>
+
+        <div class="d-flex justify-content-between border-bottom py-2">
+          <span>Laboratorium Bengkel</span>
+          <span class="badge-custom">1 Lab</span>
+        </div>
+
+        <div class="d-flex justify-content-between border-bottom py-2">
+          <span>Akses Internet Cepat</span>
+          <span class="badge-custom">Full WiFi</span>
+        </div>
+
+        <div class="d-flex justify-content-between py-2">
+          <span>Sertifikasi Industri</span>
+           </div>
+
+      </div>
+    </div>
+
+    <!-- KANAN -->
+    <div class="col-lg-4">
+      <div class="card p-3 sidebar mb-3">
+        <h5>Status Pendaftaran</h5>
+        <p>Kuota Terisi</p>
+
+        <div class="progress mb-3">
+          <div class="progress-bar" style="width:90%">100%</div>
+        </div>
+
+      <a href="daftar.html" class="btn btn-primary w-100 mb-2">DAFTAR SEKARANG</a>
+<a href="sistem_manajemen.html" class="btn btn-light w-100">Kembali</a>
+      </div>
+
+      <div class="card sidebar">
+        <img src=".//memori/TEKNIK MI 2.webp" class="img-fluid rounded-top" >
+        <div class="p-3">
+          <p>"Belajar di SMK SARASWATI membuka wawasan saya."</p>
+          <b>- rehan, Alumni 2023</b>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 SMK SARASWATI SALATIGA. Seluruh Hak Cipta Dilindungi.
+</footer>
+
+<!-- Bootstrap JS (WAJIB agar dropdown jalan) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

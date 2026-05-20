@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Qanita</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(to bottom,#022f8f,#0452d1);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Navbar */
+
+nav{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.2);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#8ec5ff;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:120px 8%;
+    gap:60px;
+    position:relative;
+}
+
+.hero-text h1{
+    font-size:70px;
+    line-height:1.1;
+    animation:slideLeft 1s ease;
+}
+
+.hero-text span{
+    color:#ffffff;
+}
+
+.hero-text h2{
+    font-size:55px;
+    margin-top:20px;
+    animation:fadeUp 1.5s ease;
+}
+
+.hero-img img{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid white;
+    animation:float 3s ease-in-out infinite;
+    box-shadow:0 0 40px rgba(255,255,255,0.3);
+}
+
+.scroll{
+    position:absolute;
+    bottom:30px;
+    font-size:30px;
+    animation:down 2s infinite;
+}
+
+/* About */
+
+.about{
+    padding:100px 8%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+.about img{
+    width:280px;
+    border-radius:20px;
+    animation:zoom 4s infinite alternate;
+}
+
+.about-text{
+    max-width:500px;
+}
+
+.about-text h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:14px 35px;
+    border:none;
+    border-radius:30px;
+    background:#7b2cff;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    background:#9d4dff;
+}
+
+/* Skill */
+
+.skills{
+    padding:100px 8%;
+    text-align:center;
+}
+
+.skills h2{
+    font-size:50px;
+    margin-bottom:50px;
+}
+
+.skill-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:20px;
+    transition:0.4s;
+    backdrop-filter:blur(10px);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:20px;
+}
+
+.bar{
+    width:100%;
+    height:12px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    background:#7b2cff;
+    border-radius:20px;
+    animation:load 3s ease;
+}
+
+/* Landing */
+
+.landing{
+    padding:100px 8%;
+    text-align:center;
+}
+
+.landing h2{
+    font-size:50px;
+    margin-bottom:50px;
+}
+
+.landing-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+}
+
+.project{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.4s;
+    color:black;
+}
+
+.project:hover{
+    transform:scale(1.05);
+}
+
+.project img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.project h3{
+    padding:15px;
+    font-size:18px;
+}
+
+.project button{
+    margin-bottom:20px;
+}
+
+/* Footer */
+
+footer{
+    padding:40px 8%;
+    text-align:center;
+    background:rgba(0,0,0,0.2);
+}
+
+.social{
+    margin-top:20px;
+}
+
+.social a{
+    display:inline-block;
+    width:45px;
+    height:45px;
+    line-height:45px;
+    border-radius:50%;
+    background:white;
+    color:#0452d1;
+    margin:0 8px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.4s;
+}
+
+.social a:hover{
+    transform:translateY(-5px);
+}
+
+/* Animations */
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+    100%{transform:translateY(0);}
+}
+
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(-100px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes down{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(10px);}
+    100%{transform:translateY(0);}
+}
+
+@keyframes zoom{
+    from{
+        transform:scale(1);
+    }
+    to{
+        transform:scale(1.05);
+    }
+}
+
+@keyframes load{
+    from{
+        width:0;
+    }
+}
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:50px;
+}
+
+.hero-text h2{
+    font-size:40px;
+}
+
+.hero-img img{
+    width:250px;
+    height:250px;
+}
+
+nav ul{
+    display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+    <div class="logo">PORTOFOLIO</div>
+
+    <ul>
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#about me">Tentang Saya</a></li>
+        <li><a href="#skill">Keahlian</a></li>
+        <li><a href="#landing">Landing Page</a></li>
+        <li><a href="#contact">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+    <h1>hayy hayy <br> aku deaa</h1>
+    <h2>10 pplg 3</h2>
+</div>
+
+<div class="hero-img">
+    <img src=".//memori/dea 1.jpg">
+</div>
+
+<div class="scroll">↓</div>
+
+</section>
+
+<!-- About -->
+
+<section class="about" id="tentang">
+
+<img src=".//memori/dea 2.jpg">
+
+<div class="about-text">
+    <h2>About me</h2>
+
+    <p>
+        Halo Hallo, perkenalkan namaku FLINDIRA DEA seorang pelajar
+        yang sedang mendalami pengembangan web.
+        Melalui proyek belajar dan eksperimen kreatif,
+        aku terus meningkatkan kemampuan desain dan coding.
+    </p>
+
+    <button class="btn">Read more</button>
+</div>
+
+</section>
+
+<!-- Skill -->
+
+<section class="skills" id="keahlian">
+
+<h2>skill</h2>
+
+<div class="skill-box">
+
+<div class="card">
+    <h3>HTML</h3>
+    <div class="bar">
+        <div class="fill" style="width:60%"></div>
+    </div>
+</div>
+
+<div class="card">
+    <h3>CSS</h3>
+    <div class="bar">
+        <div class="fill" style="width:70%"></div>
+    </div>
+</div>
+
+<div class="card">
+    <h3>JAVASCRIPT</h3>
+    <div class="bar">
+        <div class="fill" style="width:30%"></div>
+    </div>
+</div>
+
+<div class="card">
+    <h3>FIGMA</h3>
+    <div class="bar">
+        <div class="fill" style="width:50%"></div>
+    </div>
+</div>
+
+<div class="card">
+    <h3>AI</h3>
+    <div class="bar">
+        <div class="fill" style="width:60%"></div>
+    </div>
+</div>
+
+</div>
+
+</section>
+
+<!-- Landing -->
+
+<section class="landing" id="landing">
+
+<h2>Landing Page</h2>
+
+<div class="landing-box">
+
+<div class="project">
+    <img src=".//.jpg>
+    <h3>Daur Ulang Sampah</h3>
+    <button class="btn">Buka</button>
+</div>
+
+<div class="project">
+    <img src=".//memori/proyek 1.jpg>
+    <h3>Sistem Manajemen Siswa</h3>
+    <button class="btn">Buka</button>
+</div>
+
+<div class="project">
+    <img src=".//memori/proyek 2.jpg">
+    <h3>Edukasi Untuk Perubahan</h3>
+    <button class="btn">Buka</button>
+</div>
+
+<div class="project">
+    <img src=".//memori/proyek 3.jpg">
+    <h3>Rumah Impian</h3>
+    <button class="btn">Buka</button>
+</div>
+
+<div class="project">
+    <img src=".//memori/proyek 4.jpg">
+    <h3>Teknologi Guild</h3>
+    <button class="btn">Buka</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer id="kontak">
+
+<p>Gumuk Rejo, Rengunung</p>
+<p>08227649337</p>
+
+<div class="social">
+    <a href="#">f</a>
+    <a href="#">i</a>
+    <a href="#">t</a>
+    <a href="#">▶</a>
+</div>
+
+<br>
+
+<p>Terms of Service - Privacy Policy</p>
+
+</footer>
+
+</body>
+</html>
